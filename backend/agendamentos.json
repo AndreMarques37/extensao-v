@@ -1,0 +1,256 @@
+[
+  {
+    "cliente": "André",
+    "whatsapp": "37999994231",
+    "data": "20/03/2026",
+    "hora": "16:00",
+    "servicos": [
+      "Depilação Axilas",
+      "Depilação Costas",
+      "Depilação Virilha"
+    ],
+    "valorTotal": 90,
+    "id": "1774039353277",
+    "status": "cancelado"
+  },
+  {
+    "cliente": "teste",
+    "whatsapp": "12312312333",
+    "data": "20/03/2026",
+    "hora": "16:20",
+    "servicos": [
+      "Reconstrução de Sobrancelhas"
+    ],
+    "valorTotal": 50,
+    "id": "1774040651220",
+    "status": "cancelado"
+  },
+  {
+    "cliente": "teste5",
+    "whatsapp": "13412412312",
+    "data": "21/03/2026",
+    "hora": "11:00",
+    "servicos": [
+      "Depilação Buço",
+      "Depilação Braço",
+      "Depilação Costas"
+    ],
+    "valorTotal": 80,
+    "id": "1774041119487",
+    "status": "concluido"
+  },
+  {
+    "cliente": "teste6",
+    "whatsapp": "21312312331",
+    "data": "20/03/2026",
+    "hora": "12:00",
+    "servicos": [],
+    "id": "1774041191025",
+    "status": "cancelado"
+  },
+  {
+    "cliente": "teste7",
+    "whatsapp": "12312312321",
+    "data": "20/30/2026",
+    "hora": "12:00",
+    "servicos": [
+      "Design de Sobrancelhas",
+      "Design com Tintura ou Henna",
+      "Reconstrução de Sobrancelhas"
+    ],
+    "valorTotal": 135,
+    "id": "1774041230956"
+  },
+  {
+    "cliente": "teste8",
+    "whatsapp": "12367891231",
+    "data": "20/03/2026",
+    "hora": "13:20",
+    "servicos": [
+      "Depilação Axilas",
+      "Depilação Buço",
+      "Depilação Braço",
+      "Depilação Costas"
+    ],
+    "valorTotal": "100.00",
+    "id": "1774041257297",
+    "status": "concluido"
+  },
+  {
+    "cliente": "teste9",
+    "whatsapp": "12312789312",
+    "data": "01/04/2026",
+    "hora": "10:44",
+    "servicos": [
+      "Depilação Braço"
+    ],
+    "valorTotal": 25,
+    "id": "1774041871751"
+  },
+  {
+    "cliente": "teste10",
+    "whatsapp": "14120938123",
+    "data": "01/04/2026",
+    "hora": "12:00",
+    "servicos": [
+      "Depilação Axilas"
+    ],
+    "valorTotal": 25,
+    "id": "1774041931531"
+  },
+  {
+    "cliente": "Mika na Minha pika",
+    "whatsapp": "37999526837",
+    "data": "21/03/2026",
+    "hora": "10:00",
+    "servicos": [
+      "Depilação Braço",
+      "Spa dos Pés"
+    ],
+    "valorTotal": "70.00",
+    "id": "1774042716008"
+  },
+  {
+    "cliente": "jesuis",
+    "whatsapp": "12391238974",
+    "data": "21/03/2026",
+    "hora": "10:__",
+    "servicos": [
+      "Depilação Axilas",
+      "Depilação Buço"
+    ],
+    "valorTotal": 45,
+    "id": "1774042809458",
+    "status": "cancelado"
+  },
+  {
+    "cliente": "Diogo Cabeça de Pika",
+    "whatsapp": "37999385753",
+    "data": "21/03/2026",
+    "hora": "16:20",
+    "servicos": [
+      "Design de Sobrancelhas",
+      "Depilação Axilas",
+      "Depilação Buço"
+    ],
+    "valorTotal": 85,
+    "id": "1774100245299"
+  },
+  {
+    "cliente": "Andre Marques",
+    "whatsapp": "37999994231",
+    "data": "21/03/2026",
+    "hora": "16:00",
+    "servicos": [
+      "Design de Sobrancelhas",
+      "Design com Tintura ou Henna",
+      "Reconstrução de Sobrancelhas"
+    ],
+    "valorTotal": 135,
+    "id": "1774101253608"
+  },
+  {
+    "cliente": "",
+    "whatsapp": "",
+    "data": "",
+    "hora": "",
+    "servicos": [],
+    "valorTotal": 0,
+    "id": "1774101308547"
+  },
+  {
+    "cliente": "",
+    "whatsapp": "",
+    "data": "",
+    "hora": "",
+    "servicos": [],
+    "valorTotal": 0,
+    "id": "1774101346649"
+  },
+  {
+    "cliente": "",
+    "whatsapp": "",
+    "data": "",
+    "hora": "",
+    "servicos": [],
+    "valorTotal": 0,
+    "id": "1774101545253"
+  },
+  {
+    "cliente": "",
+    "whatsapp": "",
+    "data": "",
+    "hora": "",
+    "servicos": [],
+    "id": "1774102501999"
+  },
+  {
+    "cliente": "Henrque",
+    "whatsapp": "37998584336",
+    "data": "23/03/2026",
+    "hora": "20:00",
+    "servicos": [
+      "Design de Sobrancelhas",
+      "Reconstrução de Sobrancelhas"
+    ],
+    "valorTotal": "10.00",
+    "id": "1774302823016",
+    "status": "concluido"
+  },
+  {
+    "cliente": "Dioguera",
+    "whatsapp": "37999385753",
+    "data": "23/03/2026",
+    "hora": "20:00",
+    "servicos": [
+      "Depilação Coxa",
+      "Depilação Virilha"
+    ],
+    "valorTotal": "50.00",
+    "id": "1774305104029",
+    "status": "cancelado"
+  },
+  {
+    "cliente": "esads",
+    "whatsapp": "23213231232",
+    "data": "21/39/0812",
+    "hora": "12:31",
+    "servicos": [
+      "Depilação Axilas"
+    ],
+    "valorTotal": 25,
+    "id": "1774305193658"
+  },
+  {
+    "cliente": "wqewqeq'1'",
+    "whatsapp": "24343243234",
+    "data": "23/03/2026",
+    "hora": "21:00",
+    "servicos": [
+      "Depilação Buço"
+    ],
+    "valorTotal": 20,
+    "id": "1774305223587"
+  },
+  {
+    "cliente": "asadsdaasd",
+    "whatsapp": "21326362737",
+    "data": "23/03/2026",
+    "hora": "20:00",
+    "servicos": [
+      "Depilação Coxa",
+      "Depilação Canela"
+    ],
+    "valorTotal": 55,
+    "id": "1774305503155"
+  },
+  {
+    "cliente": "",
+    "whatsapp": "",
+    "data": "",
+    "hora": "",
+    "servicos": [],
+    "valorTotal": 0,
+    "id": "1774305552872"
+  }
+]
